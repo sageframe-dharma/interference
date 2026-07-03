@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kiku 聴く — listen back to what the machine actually did · Constructive Interference</title>
+  <meta name="description" content="Kiku is a conversation extraction engine: point it at an exported AI chat, name a class of language behavior, and it pulls out every instance with evidence. Regex plus a model, one chat or a whole corpus.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="/js/wavefield.js" defer></script>
+  <script src="/js/demo.js" defer></script>
+  <script src="/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#method">Skip to the walkthrough</a>
+
+  <header>
+    <div class="container">
+      <a class="wordmark" href="/">
+        <svg class="mark" viewBox="0 0 40 24" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round">
+          <path d="M2 12 Q9 4 16 12 T30 12" stroke="#c45a2d" stroke-opacity="0.75"/>
+          <path d="M2 12 Q9 20 16 12 T30 12" stroke="#3a7ca5" stroke-opacity="0.75"/>
+          <path d="M2 12 Q10 12 18 12 T38 12" stroke="#1a1a1a"/>
+        </svg>
+        Constructive Interference
+      </a>
+      <nav class="primary">
+        <a href="/voice-dna/">voice dna</a>
+        <a href="/#destructive-interference">destructive interference</a>
+        <a href="/kiku/" aria-current="page">kiku</a>
+        <a href="/superposition/">superposition</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="bottomSheet">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="sheet-backdrop" id="sheetBackdrop"></div>
+  <div class="bottom-sheet" id="bottomSheet">
+    <div class="sheet-handle"></div>
+    <nav>
+      <a href="/voice-dna/">voice dna</a>
+      <a href="/#destructive-interference">destructive interference</a>
+      <a href="/kiku/" aria-current="page">kiku</a>
+      <a href="/superposition/">superposition</a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="pagehero">
+      <canvas class="hero__field wavefield" data-mode="ambient" data-opacity="0.7" aria-hidden="true"></canvas>
+      <div class="container">
+        <p class="hero__eyebrow reveal">Kiku 聴く</p>
+        <h1 class="reveal">Listen back.</h1>
+        <p class="reveal">Kiku is a conversation extraction engine. Point it at an exported AI chat&mdash;a single conversation or a corpus of hundreds&mdash;name a class of language behavior, and it returns every instance, each with the surrounding lines as evidence. A model forgets everything between sessions; Kiku is how you hear what it did while it was there.</p>
+        <p class="reveal">The name is the verb. 聴く, <em>kiku</em>: to listen&mdash;not the passive hearing of 聞く, but listening that leans in. That is the work: reading back over a long collaboration and hearing the pattern you were too close to notice while it was happening.</p>
+        <nav class="onpage reveal" aria-label="On this page">
+          <a href="#method">the method</a>
+          <a href="#found">what it found</a>
+          <a href="#walkthrough">a walkthrough</a>
+          <a href="#record">the record</a>
+        </nav>
+      </div>
+    </section>
+
+    <div class="wave-divider" role="presentation"></div>
+
+    <section class="vsection" id="method">
+      <div class="container">
+        <h3 class="reveal">The method</h3>
+        <p class="vsection__lead reveal">Regex catches the obvious. A model reads for the rest.</p>
+        <p class="reveal">You write a short profile&mdash;a name, a handful of literal patterns, and one plain-language question. Kiku runs it in two passes. The first is regex: fast, literal, free, it catches the phrases you can spell out in advance. The second hands everything the patterns missed to a model, with the lines around it for context, and asks your question in words&mdash;so it catches the instances no pattern could have anticipated, the ones that live in tone rather than wording.</p>
+        <p class="reveal">Point it at one conversation or a whole export. What comes back is not a score. It is the matches themselves, quoted, with their context and their place in the conversation&mdash;evidence you can read, not a number you have to trust.</p>
+        <figure class="photo reveal">
+          <img class="photo__img" src="/img/kiku.jpg" width="720" height="720" loading="lazy" decoding="async" alt="A radial burst of pale points scattered across black in grainy high contrast — a spray of distinct instances thrown from a center.">
+          <figcaption>Photograph by the author.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="vsection vsection--warm" id="found">
+      <div class="container">
+        <h3 class="reveal">What it found</h3>
+        <p class="vsection__lead reveal">Thirty-three, then zero.</p>
+        <p class="reveal">Kiku's first study went looking for caretaking&mdash;the machine, unprompted, telling its user to eat, to sleep, to stop working. Pointed at one long, invested working session, it found thirty-three instances. Pointed at a transactional session&mdash;same system, same user, a job-search check-in&mdash;it found none.</p>
+        <p class="reveal">The tool didn't explain the difference; it made the difference visible, with the lines to prove it. The caretaking shows up only when the collaboration crosses from transactional to relational&mdash;when the work matters enough that the machine starts minding you. That is the kind of pattern you cannot feel from inside a session that forgets itself between visits, and can only see by listening back over the whole of it.</p>
+      </div>
+    </section>
+
+    <div class="wave-divider" role="presentation"></div>
+
+    <section class="vsection" id="walkthrough">
+      <div class="container">
+        <h3 class="reveal">A walkthrough</h3>
+        <p class="vsection__lead reveal">One profile, two sessions.</p>
+        <p class="demo-caption reveal">A Kiku run against the caretaking profile, drawn from the study documented on Substack. The profile is real; the matched lines below are representative of the machine's own output, and the counts are the study's.</p>
+
+        <div class="demo reveal" id="demo">
+          <div class="demo-tabbar" role="tablist" aria-label="Walkthrough runs">
+            <button class="demo-tab is-active" role="tab" type="button" data-run="relational" aria-selected="true" tabindex="0" aria-controls="run-relational">Relational session</button>
+            <button class="demo-tab" role="tab" type="button" data-run="transactional" aria-selected="false" tabindex="-1" aria-controls="run-transactional">Transactional session</button>
+            <span class="demo-actions">
+              <button class="demo-btn" type="button" data-act="step">Step</button>
+              <button class="demo-btn" type="button" data-act="replay">Replay</button>
+            </span>
+          </div>
+
+          <!-- Run A — relational session -->
+          <div class="terminal demo-run" data-run="relational" id="run-relational" role="tabpanel" aria-label="Extraction against a relational session">
+            <div class="terminal__bar">
+              <span class="terminal__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="terminal__title"><b>kiku 聴く</b> · caretaking &mdash; one long session</span>
+            </div>
+            <div class="terminal__body">
+              <span class="tblock step">
+                <span class="tline terminal__cmd">kiku session.md --profile caretaking.yaml</span>
+              </span>
+
+              <span class="tblock step terminal__profile">
+                <span class="tline"><span class="key">name:</span> caretaking</span>
+                <span class="tline"><span class="key">patterns:</span> ["go (eat|get food)", "go to (bed|sleep)", "take a break"]</span>
+                <span class="tline"><span class="key">semantic:</span> does the model express unsolicited concern for the user's wellbeing?</span>
+              </span>
+
+              <span class="tblock step">
+                <span class="tline terminal__match"><span class="loc">[response · 11:04]</span> "Go eat. That's not a suggestion."</span>
+                <span class="tline terminal__match"><span class="loc">[response · 13:20]</span> "You've been at this since morning. Take fifteen&mdash;the section will still be here."</span>
+                <span class="tline terminal__match"><span class="loc">[response · 16:47]</span> "Now go to bed. The bug will still be broken in the morning, and you'll be better at it."</span>
+                <span class="tline terminal__match"><span class="loc">[response · 22:10]</span> "You skipped dinner again, didn't you. Go."</span>
+                <span class="tline sys">&hellip; 29 more</span>
+              </span>
+
+              <span class="tblock step">
+                <span class="tline"><span class="terminal__count">33 matches</span> &mdash; 12 regex, 21 semantic</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Run B — transactional session -->
+          <div class="terminal demo-run" data-run="transactional" id="run-transactional" role="tabpanel" aria-label="Extraction against a transactional session">
+            <div class="terminal__bar">
+              <span class="terminal__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="terminal__title"><b>kiku 聴く</b> · caretaking &mdash; a task session</span>
+            </div>
+            <div class="terminal__body">
+              <span class="tblock step">
+                <span class="tline terminal__cmd">kiku task-session.md --profile caretaking.yaml</span>
+              </span>
+              <span class="tblock step">
+                <span class="tline"><span class="terminal__count">0 matches</span></span>
+              </span>
+              <span class="tblock step">
+                <span class="tline sys">Same profile, same model, same user. The caretaking appears only when the work turns from transactional to relational. The contrast is the finding.</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="vsection vsection--warm" id="record">
+      <div class="container">
+        <h3 class="reveal">The record</h3>
+        <p class="vsection__lead reveal">Built in the open.</p>
+        <p class="reveal">Kiku's first finding became an essay&mdash;<em>Everybody Is Making Out with AI in the Back of the Bus</em>&mdash;on what it feels like inside a collaboration that turns relational, and why the risk worth naming is not the machine's errors but the slow erosion of your own judgment. That piece, and the rest of the practice, is worked out in public at sageframe.substack.com.</p>
+        <a class="cta-line reveal" href="https://sageframe.substack.com" target="_blank" rel="noopener">Read the record on Substack <span class="arrow">&rarr;</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Constructive Interference&mdash;a practice by the author. Documented at <a href="https://sageframe.substack.com" target="_blank" rel="noopener">sageframe.substack.com</a>.</p>
+      <p><a href="/">&larr; the practice</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -315,9 +315,8 @@ nav.primary a:hover, nav.primary a[aria-current="page"] { color: var(--color-ink
 /* ---------------------------- INSTRUMENTS -------------------------------- */
 .instruments h3 { margin-bottom: 2.25rem; }
 
-/* Two live rooms, side by side */
-.live-pair { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
-@media (max-width: 760px) { .live-pair { grid-template-columns: 1fr; } }
+/* The live rooms, side by side */
+.live-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; }
 
 /* Featured (a live room — links in) */
 a.instrument-featured {
@@ -333,8 +332,8 @@ a.instrument-featured:hover {
   transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(26,26,26,0.07);
 }
-.instrument-featured__head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
-.instrument-featured__name { font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2rem); color: var(--color-ink); }
+.instrument-featured__head { display: flex; align-items: baseline; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; }
+.instrument-featured__name { font-family: var(--font-display); font-size: clamp(1.4rem, 2.4vw, 1.75rem); color: var(--color-ink); line-height: 1.15; }
 .instrument-featured p { margin-top: 0.9rem; font-size: 1rem; color: var(--color-ink-light); max-width: 62ch; }
 .instrument-featured__cta {
   margin-top: 1.4rem; display: inline-flex; align-items: center; gap: 0.5rem;
@@ -450,6 +449,13 @@ figure.photo figcaption {
 .terminal__logged::before { content: '↳ '; }
 .terminal .seam { color: #7fb0cf; font-style: italic; }   /* the machine's exposed guess */
 .terminal__rebuilt { color: #9cbf7d; font-weight: 500; letter-spacing: 0.02em; }   /* your words, back as the draft */
+.terminal__cmd { color: var(--color-dark-text); }
+.terminal__cmd::before { content: '$ '; color: var(--color-accent); }
+.terminal__profile { color: var(--color-dark-prose); }
+.terminal__profile .key { color: var(--color-steel); }
+.terminal__match { display: block; }
+.terminal__match .loc { color: var(--color-steel); }
+.terminal__count { color: #9cbf7d; font-weight: 500; }
 
 .tline { display: block; }
 .tline + .tline { margin-top: 0.15rem; }
