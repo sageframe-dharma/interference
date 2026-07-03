@@ -39,8 +39,11 @@
 
     // interactive state
     var phi = Math.PI;          // current phase difference
-    var targetPhi = Math.PI;    // where the pointer wants it
+    var targetPhi = Math.PI;    // where the pointer wants it (interactive)
     var pointing = false;
+    var heroOffset = 0;         // ambient: gentle pointer lean
+    var heroPointing = false;
+    var heroTimer = null;
 
     function resize() {
       dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -107,7 +110,10 @@
         render(t, phi);
         updateReadout(phi);
       } else {
-        render(t, ambientPhi(t));
+        // ambient: the slow beat, gently leaned by the pointer over the hero
+        var target = ambientPhi(t) + (heroPointing ? heroOffset : 0);
+        phi += (target - phi) * 0.06;
+        render(t, phi);
       }
       rafId = window.requestAnimationFrame(loop);
     }
@@ -152,6 +158,25 @@
         updateReadout(targetPhi);
         e.preventDefault();
       });
+    }
+
+    // ambient mode: gentle pointer reactivity across the whole hero section
+    // (listens on the section, not the canvas, so it works under the text)
+    if (mode === 'ambient' && !reduce) {
+      var region = canvas.closest('section') || canvas.parentNode;
+      if (region) {
+        var REACH = Math.PI * 1.1; // full-width sweep ≈ ±0.55π around the beat
+        region.addEventListener('mousemove', function (e) {
+          var rect = region.getBoundingClientRect();
+          if (!rect.width) return;
+          var x = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+          heroOffset = (x - 0.5) * REACH;
+          heroPointing = true;
+          if (heroTimer) clearTimeout(heroTimer);
+          heroTimer = setTimeout(function () { heroPointing = false; }, 1400);
+        }, { passive: true });
+        region.addEventListener('mouseleave', function () { heroPointing = false; });
+      }
     }
 
     // init
