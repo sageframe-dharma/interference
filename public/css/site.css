@@ -470,6 +470,7 @@ figure.photo figcaption {
 .flag-level .lvl2 { color: var(--color-steel); }
 .flag { display: block; margin: 0.6rem 0; padding-left: 1.4rem; }
 .flag .code { display: inline-block; min-width: 1.4em; color: var(--color-ground); font-weight: 600; }
+.flag .code.di { min-width: auto; color: var(--color-steel); font-weight: 500; margin-right: 0.4rem; }
 .flag .code.k { color: var(--color-accent); }
 .flag .code.r { color: var(--color-steel); }
 .flag .code.q { color: #d9b48f; }
