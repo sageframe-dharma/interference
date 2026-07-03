@@ -315,8 +315,9 @@ nav.primary a:hover, nav.primary a[aria-current="page"] { color: var(--color-ink
 /* ---------------------------- INSTRUMENTS -------------------------------- */
 .instruments h3 { margin-bottom: 2.25rem; }
 
-/* The live rooms, side by side */
-.live-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; }
+/* The live rooms, in a grid */
+.live-pair { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+@media (max-width: 720px) { .live-pair { grid-template-columns: 1fr; } }
 
 /* Featured (a live room — links in) */
 a.instrument-featured {
