@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Constructive Interference — a practice for keeping your voice while working with AI</title>
+  <meta name="description" content="A human voice and a machine's assistance can cancel or amplify. Constructive Interference is a small set of instruments for keeping a writer's voice, judgment, and understanding intact while working with AI.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="/js/wavefield.js" defer></script>
+  <script src="/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#instruments">Skip to the instruments</a>
+
+  <header>
+    <div class="container">
+      <a class="wordmark" href="/">
+        <svg class="mark" viewBox="0 0 40 24" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round">
+          <path d="M2 12 Q9 4 16 12 T30 12" stroke="#c45a2d" stroke-opacity="0.75"/>
+          <path d="M2 12 Q9 20 16 12 T30 12" stroke="#3a7ca5" stroke-opacity="0.75"/>
+          <path d="M2 12 Q10 12 18 12 T38 12" stroke="#1a1a1a"/>
+        </svg>
+        Constructive Interference
+      </a>
+      <nav class="primary">
+        <a href="/voice-dna/">voice dna</a>
+        <a href="#destructive-interference">destructive interference</a>
+        <a href="#kiku">kiku</a>
+        <a href="/superposition/">superposition</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="bottomSheet">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="sheet-backdrop" id="sheetBackdrop"></div>
+  <div class="bottom-sheet" id="bottomSheet">
+    <div class="sheet-handle"></div>
+    <nav>
+      <a href="/voice-dna/">voice dna</a>
+      <a href="#destructive-interference">destructive interference</a>
+      <a href="#kiku">kiku</a>
+      <a href="#superposition">superposition</a>
+    </nav>
+  </div>
+
+  <main id="top">
+    <section class="hero">
+      <canvas class="hero__field wavefield" data-mode="ambient" aria-hidden="true"></canvas>
+      <div class="container">
+        <p class="hero__eyebrow reveal">The practice</p>
+        <h1 class="reveal">Constructive interference.</h1>
+        <dl class="couplet reveal">
+          <dt class="is-physics">physics</dt>
+          <dd>Two waves meet in phase; where the crests line up, the signal grows.</dd>
+          <dt class="is-practice">practice</dt>
+          <dd>A person's voice and a machine's assistance, lined up on purpose, so the writing comes out more itself, not less.</dd>
+        </dl>
+        <p class="hero__intro reveal">Two waves can meet two ways. Out of phase, they cancel, and the water goes flat. In phase, they add, and the crest doubles. Most writing done with a machine is the first case: the model's cadence and the writer's average into something smoother and emptier than either one alone. Constructive interference is the practice of arranging for the second case&mdash;a small set of instruments for keeping a writer's voice, judgment, and understanding intact while they work with a machine, and sharper for it.</p>
+        <p class="hero__note reveal">The instruments below are built and building. One is finished enough to walk through.</p>
+      </div>
+    </section>
+
+    <div class="wave-divider" role="presentation"></div>
+
+    <section class="twowaves" id="two-waves">
+      <div class="container">
+        <h3 class="reveal">Two waves</h3>
+        <p class="vsection__lead reveal">Drag to bring them into phase.</p>
+        <div class="twowaves__grid">
+          <figure class="wavelab reveal">
+            <span class="wavelab__hint" aria-hidden="true">drag &harr;</span>
+            <canvas class="wavefield" data-mode="interactive" aria-hidden="true"></canvas>
+            <span class="wavefield-readout is-cancel" data-role="readout">out of phase &middot; cancelling</span>
+          </figure>
+          <div class="twowaves__copy reveal">
+            <p>Two signals of the same frequency add by their phase. Aligned, crest reinforces crest and the sum stands twice as tall&mdash;constructive. Opposed by half a wavelength, crest meets trough and they erase each other&mdash;destructive. Everything between is their exact sum.</p>
+            <p>The practice puts a person's voice on one wave and the machine's on the other, and works to keep them in phase.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-divider wave-divider--tight" role="presentation"></div>
+
+    <section class="instruments" id="instruments">
+      <div class="container">
+        <h3 class="reveal">The instruments</h3>
+
+        <div class="live-pair">
+          <a class="instrument-featured reveal" href="/voice-dna/">
+            <div class="instrument-featured__head">
+              <span class="instrument-featured__name">Voice DNA</span>
+              <span class="status is-live">live</span>
+            </div>
+            <p>Your voice, read back to you from your own writing, then compiled into a working instrument. One face audits a draft and tells you where it stops sounding like you. The other briefs a session so it starts in your voice instead of the machine's. A mirror, not a judge: it never scores your prose good or bad, and it never guesses whether a machine wrote it. The only question it asks&mdash;does this sound like you?</p>
+            <span class="instrument-featured__cta">Walk through Voice DNA <span class="arrow">&rarr;</span></span>
+          </a>
+
+          <a class="instrument-featured reveal" href="/superposition/">
+            <div class="instrument-featured__head">
+              <span class="instrument-featured__name">Superposition</span>
+              <span class="status is-live">live</span>
+            </div>
+            <p>Two voices&mdash;yours and the machine's&mdash;held in one draft until the work collapses it to yours. You have something real to write and no practiced way to write it: a toast, a eulogy, a letter to a board, an essay. Superposition walks you through it. You answer questions and react to short drafts; it builds the piece from what you reject, correct, and add, shows you every place it guessed past what you gave, and will not write it for you. What comes out is yours, because your judgment shaped every part that matters.</p>
+            <span class="instrument-featured__cta">Walk through Superposition <span class="arrow">&rarr;</span></span>
+          </a>
+        </div>
+
+        <div class="instrument-list">
+          <div class="instrument-row reveal" id="destructive-interference">
+            <span class="instrument-row__name">Destructive Interference</span>
+            <span class="status">taxonomy &middot; in development</span>
+            <p class="instrument-row__desc">The map of what goes wrong. Eight named classes of structural failure in AI-influenced prose: the emptied intensifier, the false balance, the ending that only restates. Writer-independent&mdash;these are failures in anyone's draft, not one person's habits. The point of naming them is discernment. A failure with a name is one you can see coming and cut on sight.</p>
+          </div>
+          <div class="instrument-row reveal" id="kiku">
+            <span class="instrument-row__name">Kiku <span class="kanji">聴く</span></span>
+            <span class="status">tool &middot; built</span>
+            <p class="instrument-row__desc">Kiku listens to a finished AI collaboration and pulls out one class of language behavior on command&mdash;every place the model slid into caretaking, say, or every place the writer pushed back. Regex catches the obvious hits; a model reads for the ones no pattern could. It is how the practice studies what AI language does across a long working session, with evidence instead of impression.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Constructive Interference&mdash;a practice by the author. Documented at <a href="https://sageframe.substack.com" target="_blank" rel="noopener">sageframe.substack.com</a>.</p>
+      <p>Photographs by the author.</p>
+    </div>
+  </footer>
+</body>
+</html>

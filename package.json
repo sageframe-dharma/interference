@@ -1,0 +1,12 @@
+{
+  "name": "interference",
+  "version": "1.0.0",
+  "description": "Constructive Interference — public explainer for the practice and its instruments",
+  "scripts": {
+    "build": "npx @11ty/eleventy",
+    "dev": "npx @11ty/eleventy --serve"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^3.0.0"
+  }
+}

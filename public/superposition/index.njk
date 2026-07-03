@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Superposition — say it the way you'd say it · Constructive Interference</title>
+  <meta name="description" content="Superposition walks a writer who isn't a writer through producing a piece that is genuinely theirs — a toast, a eulogy, a letter, an essay. It builds the piece from your reactions, shows its guesses, and refuses to ghostwrite.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="/js/wavefield.js" defer></script>
+  <script src="/js/demo.js" defer></script>
+  <script src="/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#room">Skip to the walkthrough</a>
+
+  <header>
+    <div class="container">
+      <a class="wordmark" href="/">
+        <svg class="mark" viewBox="0 0 40 24" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round">
+          <path d="M2 12 Q9 4 16 12 T30 12" stroke="#c45a2d" stroke-opacity="0.75"/>
+          <path d="M2 12 Q9 20 16 12 T30 12" stroke="#3a7ca5" stroke-opacity="0.75"/>
+          <path d="M2 12 Q10 12 18 12 T38 12" stroke="#1a1a1a"/>
+        </svg>
+        Constructive Interference
+      </a>
+      <nav class="primary">
+        <a href="/voice-dna/">voice dna</a>
+        <a href="/#destructive-interference">destructive interference</a>
+        <a href="/#kiku">kiku</a>
+        <a href="/superposition/" aria-current="page">superposition</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="bottomSheet">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="sheet-backdrop" id="sheetBackdrop"></div>
+  <div class="bottom-sheet" id="bottomSheet">
+    <div class="sheet-handle"></div>
+    <nav>
+      <a href="/voice-dna/">voice dna</a>
+      <a href="/#destructive-interference">destructive interference</a>
+      <a href="/#kiku">kiku</a>
+      <a href="/superposition/" aria-current="page">superposition</a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="pagehero">
+      <canvas class="hero__field wavefield" data-mode="ambient" data-opacity="0.7" aria-hidden="true"></canvas>
+      <div class="container">
+        <p class="hero__eyebrow reveal">Superposition</p>
+        <h1 class="reveal">Say it the way you'd say it.</h1>
+        <p class="reveal">Superposition is the guided-collaboration instrument of the practice. You have something real to write&mdash;a toast, a eulogy, a letter, an essay&mdash;and no practiced way to write it. It walks you through, start to finish. You answer questions and react to short drafts; you never touch a prompt or see any machinery. From your side it is one long conversation with someone listening closely. What comes out is yours: your material fills it, your voice carries it, your judgment shaped every part that matters.</p>
+        <p class="reveal">The name is the method. Two waves can occupy one place at once&mdash;your voice and the machine's, superposed in a single draft&mdash;until the work collapses them to one. It collapses to yours. That is a design position, not a promise: the instrument is built so it cannot hand you a finished piece you sign without your own judgment firing. A draft that sounds like you but isn't is the failure it guards against hardest, because that is the one that lowers your guard.</p>
+        <nav class="onpage reveal" aria-label="On this page">
+          <a href="#room">the room</a>
+          <a href="#angle">the angle</a>
+          <a href="#voice">the voice</a>
+          <a href="#draft">the draft</a>
+          <a href="#walkthrough">a walkthrough</a>
+          <a href="#record">the record</a>
+        </nav>
+      </div>
+    </section>
+
+    <div class="wave-divider" role="presentation"></div>
+
+    <section class="vsection" id="room">
+      <div class="container">
+        <h3 class="reveal">The room</h3>
+        <p class="vsection__lead reveal">One long conversation.</p>
+        <p class="reveal">You never write a prompt, never see a stage, never learn a word of tool vocabulary. You answer questions and read short drafts, and you say what's wrong with them. It holds the structure; you do the part only you can do&mdash;decide what's true, what matters, and what sounds like you. It is built for a person who is literate and has taste but doesn't write much, and may never have used a tool like this. Tools that optimize for a finished artifact remove the person from the loop. Superposition is built the other way around: the person makes every call that carries the piece.</p>
+        <figure class="photo reveal">
+          <img class="photo__img" src="/img/superposition-hero.jpg" width="720" height="720" loading="lazy" decoding="async" alt="Night branches and pale leaves over dark water with a single light above, grainy black and white — a source and its reflection held in one frame.">
+          <figcaption>Photograph by the author.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="vsection" id="angle">
+      <div class="container">
+        <h3 class="reveal">The angle</h3>
+        <p class="vsection__lead reveal">It starts with a stake, not a sentence.</p>
+        <p class="reveal">Before anything is written, it keeps asking why&mdash;why this piece, why you, why now&mdash;until it reaches something you actually believe or have at stake. Voice rides on that. A piece written without an angle you care about comes out clear, correct, and flat, and nothing downstream fixes it. If no angle surfaces, the instrument says so plainly rather than manufacturing enthusiasm to cover the gap. It never flatters. The only warmth in the room is what the work found.</p>
+      </div>
+    </section>
+
+    <section class="vsection vsection--warm" id="voice">
+      <div class="container">
+        <h3 class="reveal">The voice</h3>
+        <p class="vsection__lead reveal">You can reject what you can't name.</p>
+        <p class="reveal">Most people can't describe their own voice. They can still hear "that's not me" the moment it is said back to them. Superposition builds the register from that&mdash;from what you reject, what you correct, and, the real tell, what you add on your own. It hears you the same way <a href="/voice-dna/">Voice DNA</a> does: the same listening, pointed at a piece instead of a profile.</p>
+      </div>
+    </section>
+
+    <div class="wave-divider" role="presentation"></div>
+
+    <section class="vsection" id="draft">
+      <div class="container">
+        <h3 class="reveal">The draft</h3>
+        <p class="vsection__lead reveal">Correction, not approval.</p>
+        <p class="reveal">When it drafts, it shows its seams. Every place it guessed past what you actually gave, it marks in plain words, as a question back to you: is this right, or is this me guessing? Reading the draft is a correction task, not a nod-it-through. And when you say "that's better," it checks which kind of better: did you take the line and build on it&mdash;yours now&mdash;or did it out-talk you? The first locks in. The second hands the pen back. If the piece will be heard instead of read, it is built for the ear&mdash;from how you actually say things out loud, not how anyone writes them down.</p>
+      </div>
+    </section>
+
+    <section class="vsection" id="walkthrough">
+      <div class="container">
+        <h3 class="reveal">A walkthrough</h3>
+        <p class="vsection__lead reveal">Two short runs.</p>
+        <p class="demo-caption reveal">Meet <strong>Dev Okafor</strong>&mdash;invented for this page. A heavy-equipment mechanic writing a best-man toast for his brother. He talks in short, dry, concrete lines and can't stand anything that sounds like a greeting card. He's never written more than a text message. Everything below is fiction, built to show the instrument working.</p>
+
+        <div class="demo reveal" id="demo">
+          <div class="demo-tabbar" role="tablist" aria-label="Walkthrough runs">
+            <button class="demo-tab is-active" role="tab" type="button" data-run="seams" aria-selected="true" tabindex="0" aria-controls="run-seams">Seamed draft</button>
+            <button class="demo-tab" role="tab" type="button" data-run="openings" aria-selected="false" tabindex="-1" aria-controls="run-openings">Wrong openings</button>
+            <span class="demo-actions">
+              <button class="demo-btn" type="button" data-act="step">Step</button>
+              <button class="demo-btn" type="button" data-act="replay">Replay</button>
+            </span>
+          </div>
+
+          <!-- Run A — the seamed draft -->
+          <div class="terminal demo-run" data-run="seams" id="run-seams" role="tabpanel" aria-label="A seamed draft">
+            <div class="terminal__bar">
+              <span class="terminal__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="terminal__title"><b>superposition</b> · seamed draft &mdash; best-man toast</span>
+            </div>
+            <div class="terminal__body">
+              <span class="tblock step sys">It drafts in your voice, then shows you every place it guessed.</span>
+
+              <span class="tblock step">
+                <span class="tline"><span class="terminal__label">DRAFT</span></span>
+                <span class="tline terminal__draft">Sam and I grew up in our dad's shop. <span class="seam">[guess &mdash; a specific memory would land harder; what were you two actually doing?]</span> He was the one who always believed in me. <span class="seam">[guess &mdash; or is that too much? how would you say it?]</span> Then he met Priya, and I knew he was done for, in the best way. <span class="seam">[guess &mdash; "done for" reads as a joke; keep it?]</span></span>
+              </span>
+
+              <span class="tblock step">
+                <span class="tline tindent"><span class="terminal__speaker">DEV:</span> "Grew up in the shop" &mdash; fine, but say what happened. I put the same transmission gasket in backwards twice on a '78 F-250. Sam fixed it both times and never told our dad.</span>
+                <span class="tline tindent"><span class="terminal__speaker">DEV:</span> "Believed in me" &mdash; nobody in my family talks like that. He just handed me the harder job and walked off. That was it.</span>
+                <span class="tline tindent"><span class="terminal__speaker">DEV:</span> "Done for, in the best way" &mdash; cut it, that's a fridge magnet. He met Priya and started showing up to work on time. That's how I knew.</span>
+              </span>
+
+              <span class="tblock step">
+                <span class="tline"><span class="terminal__rebuilt">REBUILT</span> <span class="sys">(your words, back as the draft)</span></span>
+                <span class="tline terminal__draft">When we were kids I put the same gasket in backwards twice on a '78 F-250. Sam fixed it both times and never told our dad. He never said I could do it, either&mdash;he just handed me the harder job and walked off. Then Priya showed up, and he started coming to work on time. That's when I knew.</span>
+                <span class="tline terminal__logged">concrete over sentiment; warmth shown in an action, never stated; dry</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Run B — the wrong openings -->
+          <div class="terminal demo-run" data-run="openings" id="run-openings" role="tabpanel" aria-label="Three wrong openings">
+            <div class="terminal__bar">
+              <span class="terminal__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="terminal__title"><b>superposition</b> · three ways in &mdash; the open</span>
+            </div>
+            <div class="terminal__body">
+              <span class="tblock step sys">Same opening, three ways, each wrong in its own direction. Your "no" is the tuning.</span>
+
+              <span class="tblock step">
+                <span class="tline"><span class="terminal__label">OPEN A</span></span>
+                <span class="tline terminal__draft">"Good evening, everyone. For those who don't know me, I'm Dev, Sam's older brother, and it's my honor to say a few words."</span>
+                <span class="tline tindent"><span class="terminal__speaker">DEV:</span> That's a press release. "It's my honor." I'd never. Sounds like I'm accepting an award.</span>
+              </span>
+
+              <span class="tblock step">
+                <span class="tline"><span class="terminal__label">OPEN B</span></span>
+                <span class="tline terminal__draft">"You don't get to choose your family&mdash;but if I could, I'd choose Sam every time."</span>
+                <span class="tline tindent"><span class="terminal__speaker">DEV:</span> No. Fridge magnet. And it's a lie&mdash;he's a pain in the ass. That's the joke I'd actually open on.</span>
+              </span>
+
+              <span class="tblock step">
+                <span class="tline"><span class="terminal__label">OPEN C</span></span>
+                <span class="tline terminal__draft">"Sam asked me to keep this short and clean. Funny, from a guy who's never kept anything short or clean in his life."</span>
+                <span class="tline tindent"><span class="terminal__speaker">DEV:</span> That's me. Dry, true. But it's only going for the laugh&mdash;I want to land it somewhere warmer. Start there. Don't stop there.</span>
+              </span>
+
+              <span class="tblock step">
+                <span class="tline terminal__logged">register: dry, understating, concrete; opens on a real needle, lands on warmth earned, not declared</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="vsection vsection--warm" id="record">
+      <div class="container">
+        <h3 class="reveal">The record</h3>
+        <p class="vsection__lead reveal">Built in the open.</p>
+        <p class="reveal">Like the rest of the practice, this is worked out in public, run by run, with what it still doesn't know left visible. The record lives at sageframe.substack.com.</p>
+        <a class="cta-line reveal" href="https://sageframe.substack.com" target="_blank" rel="noopener">Read the record on Substack <span class="arrow">&rarr;</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Constructive Interference&mdash;a practice by the author. Documented at <a href="https://sageframe.substack.com" target="_blank" rel="noopener">sageframe.substack.com</a>.</p>
+      <p><a href="/">&larr; the practice</a></p>
+    </div>
+  </footer>
+</body>
+</html>

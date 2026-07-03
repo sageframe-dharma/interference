@@ -1,0 +1,13 @@
+# Private prompts (house convention)
+prompts/
+
+# Eleventy / Node
+_site/
+node_modules/
+.cache/
+
+# OS
+.DS_Store
+
+# Env
+.env

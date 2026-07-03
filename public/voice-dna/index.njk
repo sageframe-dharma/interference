@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voice DNA — does this sound like you? · Constructive Interference</title>
+  <meta name="description" content="Voice DNA reads a writer's own work and returns an evidence-anchored characterization of their voice, then compiles it into a personal instrument. A mirror, not a judge: it asks only whether a draft sounds like you.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="/js/wavefield.js" defer></script>
+  <script src="/js/demo.js" defer></script>
+  <script src="/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#mirror">Skip to the walkthrough</a>
+
+  <header>
+    <div class="container">
+      <a class="wordmark" href="/">
+        <svg class="mark" viewBox="0 0 40 24" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round">
+          <path d="M2 12 Q9 4 16 12 T30 12" stroke="#c45a2d" stroke-opacity="0.75"/>
+          <path d="M2 12 Q9 20 16 12 T30 12" stroke="#3a7ca5" stroke-opacity="0.75"/>
+          <path d="M2 12 Q10 12 18 12 T38 12" stroke="#1a1a1a"/>
+        </svg>
+        Constructive Interference
+      </a>
+      <nav class="primary">
+        <a href="/voice-dna/" aria-current="page">voice dna</a>
+        <a href="/#destructive-interference">destructive interference</a>
+        <a href="/#kiku">kiku</a>
+        <a href="/superposition/">superposition</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="bottomSheet">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="sheet-backdrop" id="sheetBackdrop"></div>
+  <div class="bottom-sheet" id="bottomSheet">
+    <div class="sheet-handle"></div>
+    <nav>
+      <a href="/voice-dna/" aria-current="page">voice dna</a>
+      <a href="/#destructive-interference">destructive interference</a>
+      <a href="/#kiku">kiku</a>
+      <a href="/#superposition">superposition</a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="pagehero">
+      <canvas class="hero__field wavefield" data-mode="ambient" data-opacity="0.7" aria-hidden="true"></canvas>
+      <div class="container">
+        <p class="hero__eyebrow reveal">Voice DNA</p>
+        <h1 class="reveal">Does this sound like you?</h1>
+        <p class="reveal">Voice DNA is the corpus-primary instrument of the practice. It reads what a writer has written and returns a characterization of the voice&mdash;what it does, how it moves, what it will not do&mdash;anchored to quoted lines from the writer's own pages. Then it compiles that characterization into a personal instrument the writer keeps.</p>
+        <p class="reveal">Two things it is not. It is not a grader: it never says the prose is good or bad. It is not a detector: it never rules on whether a machine was involved. It measures one thing, against one standard&mdash;the writer's own voice&mdash;and asks one question. Does this sound like you?</p>
+        <nav class="onpage reveal" aria-label="On this page">
+          <a href="#mirror">the mirror</a>
+          <a href="#two-ways">two ways in</a>
+          <a href="#profile">the profile</a>
+          <a href="#walkthrough">a walkthrough</a>
+          <a href="#record">the record</a>
+        </nav>
+      </div>
+    </section>
+
+    <div class="wave-divider" role="presentation"></div>
+
+    <section class="vsection" id="mirror">
+      <div class="container">
+        <h3 class="reveal">The mirror</h3>
+        <p class="vsection__lead reveal">A mirror, not a judge.</p>
+        <p class="reveal">A judge holds your writing up to an outside standard and scores it. A mirror holds it up to itself. Voice DNA characterizes what a voice already is: the shape of its sentences, the moves it favors, the words it will not use, the way it shifts as the room changes. It has no opinion about whether that voice is good. It has one job&mdash;to show the voice clearly enough that the writer recognizes it, and to catch the places where a draft drifts off it.</p>
+        <p class="reveal">Tools in this space mostly ask "human or machine?"&mdash;a question aimed at institutions, answered with a verdict. Voice DNA asks "is this you?"&mdash;a question aimed at the writer, answered with evidence they can check line by line.</p>
+        <figure class="photo reveal">
+          <img class="photo__img" src="/img/vdna-mirror.jpg" width="720" height="720" loading="lazy" decoding="async" alt="A silhouetted figure seen through a barred window in grainy black and white — present, but not fully legible.">
+          <figcaption>Photograph by the author.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="vsection" id="two-ways">
+      <div class="container">
+        <h3 class="reveal">Two ways in</h3>
+        <p class="vsection__lead reveal">Corpus, or interrogation.</p>
+        <p class="reveal">Most writers come in through their corpus&mdash;the writing they already have. The instrument reads across it, counts what can be counted, names what recurs, and every claim it makes points back to a line on the page.</p>
+        <p class="reveal">Writers with little or no corpus come in the other way: interrogation. The instrument writes badly on purpose and watches how the writer reacts. It drills down to what the writer actually cares about, floats deliberately wrong drafts, and builds the profile out of the reactions and the corrections. A writer with nothing published still comes out with a complete profile. The reaction to a bad sentence carries as much signal as a good one&mdash;often more, because a writer knows their allergies before they can name their moves.</p>
+        <p class="reveal">The same listening runs inside <a href="/superposition/">Superposition</a>, which helps a writer make a piece instead of a profile.</p>
+      </div>
+    </section>
+
+    <section class="vsection vsection--warm" id="profile">
+      <div class="container">
+        <h3 class="reveal">The profile</h3>
+        <p class="vsection__lead reveal">Evidence, not assertion.</p>
+        <p class="reveal">The output is a profile where every claim carries its evidence. No line survives that could be true of any competent writer; if a claim would fit a stranger's profile just as well, it is cut. Each one quotes the page it came from.</p>
+
+        <figure class="claim reveal">
+          <div class="claim__pattern">The delayed subject</div>
+          <p class="claim__rule">She holds the sentence's subject back behind a clause of place, so the ground arrives before the person standing on it.</p>
+          <blockquote class="claim__quote">"Across the shingle, past the tideline where the gulls were still working, she came down at last to the water."</blockquote>
+          <div class="claim__tag"><span>prose</span><span>essay &middot; memoir</span><span>invariant</span><span>strength 4</span></div>
+          <dl class="claim__gloss">
+            <div><dt>source</dt><dd>where the evidence lives&mdash;here, finished prose</dd></div>
+            <div><dt>registers</dt><dd>the cells it holds in, scoped rather than averaged flat</dd></div>
+            <div><dt>stability</dt><dd>present across decades&mdash;voice, not this year's fashion</dd></div>
+            <div><dt>strength</dt><dd>independent reads that found it; two or more is convergence</dd></div>
+          </dl>
+          <figcaption>An invented claim, shown in the profile's format.</figcaption>
+        </figure>
+
+        <figure class="photo reveal">
+          <img class="photo__img" src="/img/vdna-profile.jpg" width="655" height="655" loading="lazy" decoding="async" alt="Layered metal grating and a reflected grid distorting in high-contrast black and white — structure and texture, no face.">
+          <figcaption>Photograph by the author.</figcaption>
+        </figure>
+
+        <p class="reveal">The profile is validated two ways. Across time: a writer's work from twenty years ago, set beside this year's, separates what holds from what is passing. What survives the decades is voice. What only shows up lately is fashion, and it is labeled as fashion. And by the writer: the profile is not finished until the writer reads it and recognizes themselves in it. The ear is the last check.</p>
+        <p class="reveal">Then it compiles. The profile becomes a personal instrument with two faces. The audit face reads a draft against the writer's own register and flags where it stops sounding like them&mdash;their banned words, their rhythm, their rules for how the voice shifts. The framing face runs the other direction: it briefs a session before a word is written, so the work starts in the writer's voice instead of drifting toward the machine's and being dragged back.</p>
+        <div class="faces reveal">
+          <div class="face"><span class="face__label">audit</span><p>Reads a draft against your register and flags where it stops sounding like you.</p></div>
+          <div class="face"><span class="face__label">framing</span><p>Briefs a session before a word is written, so it starts in your voice, not the machine's.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-divider" role="presentation"></div>
+
+    <section class="vsection" id="walkthrough">
+      <div class="container">
+        <h3 class="reveal">A walkthrough</h3>
+        <p class="vsection__lead reveal">Two short runs.</p>
+        <p class="demo-caption reveal">Meet <strong>Nadia Sorel</strong>&mdash;invented for this page. A nature-and-memory essayist who writes in long, accreting sentences, all momentum and subordinate turns. Almost nothing of hers is published, so she comes in through interrogation. The writer, the voice, and the drafts below are fiction, built to show the instrument working.</p>
+
+        <div class="demo reveal" id="demo">
+          <div class="demo-tabbar" role="tablist" aria-label="Walkthrough runs">
+            <button class="demo-tab is-active" role="tab" type="button" data-run="interro" aria-selected="true" tabindex="0" aria-controls="run-interro">Interrogation</button>
+            <button class="demo-tab" role="tab" type="button" data-run="audit" aria-selected="false" tabindex="-1" aria-controls="run-audit">Audit</button>
+            <span class="demo-actions">
+              <button class="demo-btn" type="button" data-act="step">Step</button>
+              <button class="demo-btn" type="button" data-act="replay">Replay</button>
+            </span>
+          </div>
+
+        <!-- Run A — interrogation -->
+        <div class="terminal demo-run" data-run="interro" id="run-interro" role="tabpanel" aria-label="Interrogation session">
+          <div class="terminal__bar">
+            <span class="terminal__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="terminal__title"><b>voice-dna</b> · interrogation &mdash; session 01</span>
+          </div>
+          <div class="terminal__body">
+            <span class="tblock step sys">The instrument writes badly on purpose. You react. The reactions are the data.</span>
+
+            <span class="tblock step">
+              <span class="tline"><span class="terminal__prompt">&rsaquo;</span> <span class="terminal__label">DRAFT A</span></span>
+              <span class="tline terminal__draft tindent">"A landscape of great beauty opened before her, and there was a stillness in the morning that felt almost like peace."</span>
+              <span class="tline tindent"><span class="terminal__speaker">NADIA:</span> No&mdash;two of my worst reflexes in one line. "Landscape" names nothing. Which ground? What grew on it? And "a stillness that felt almost like peace" paints the mood on top of the place instead of letting it rise off the ground. Give me frost on the fence wire and the peace takes care of itself.</span>
+              <span class="tline terminal__logged tindent">logged &mdash; kills generic "landscape"; wants the specific ground first</span>
+              <span class="tline terminal__logged tindent">logged &mdash; kills mood painted over place</span>
+            </span>
+
+            <span class="tblock step">
+              <span class="tline"><span class="terminal__prompt">&rsaquo;</span> <span class="terminal__label">DRAFT B</span> <span class="sys">(concrete, per your reaction)</span></span>
+              <span class="tline terminal__draft tindent">"Frost held the top wire of the fence &mdash; bright, exact &mdash; and the field beyond had not yet decided what colour it would be."</span>
+              <span class="tline tindent"><span class="terminal__speaker">NADIA:</span> Closer. I'd keep most of it. But the dash cutting in with "bright, exact" is me interrupting myself. I do it constantly, and I've learned it's a tic, not a rhythm. Let the clause carry it: "Frost held the top wire, bright and exact, and the field beyond&hellip;"</span>
+              <span class="tline terminal__logged tindent">logged &mdash; dislikes the em-dash aside; prefers the clause that keeps the sentence moving</span>
+              <span class="tline terminal__logged tindent">logged &mdash; long, coordinate sentences; momentum over compression</span>
+            </span>
+
+            <span class="tblock step">
+              <span class="tline"><span class="terminal__prompt">&rsaquo;</span> <span class="terminal__label">DRAFT C</span> <span class="sys">(does this sound like you, or like someone doing you?)</span></span>
+              <span class="tline terminal__draft tindent">"She walked. The cold was total. Nothing moved. She understood."</span>
+              <span class="tline tindent"><span class="terminal__speaker">NADIA:</span> That's the opposite of me. Four flat slabs. I don't march a reader through short sentences; I follow the sentence down its own switchbacks until it arrives somewhere it hadn't planned to go. Whoever that is, it isn't me.</span>
+              <span class="tline terminal__logged tindent">logged &mdash; rejects clipped declarative runs; the voice is long-breathed and accreting</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Run B — audit -->
+        <div class="terminal demo-run" data-run="audit" id="run-audit" role="tabpanel" aria-label="Audit run">
+          <div class="terminal__bar">
+            <span class="terminal__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="terminal__title"><b>voice-nadia</b> · audit &mdash; draft: "Sardine Run," ch. 3</span>
+          </div>
+          <div class="terminal__body">
+            <span class="tblock step">
+              <span class="tline sys">draft under audit</span>
+              <span class="tline terminal__draft">"There was a kind of emptiness to the coast that morning that felt like grief &mdash; the landscape grey, the water greyer &mdash; and she went into the cold without letting herself think."</span>
+            </span>
+
+            <span class="tblock step">
+              <span class="flag-level"><span class="lvl1">LEVEL 1 · ACT</span></span>
+              <span class="flag">
+                <span class="code k">K</span> <span class="quote">"There was a kind of emptiness &hellip; that felt like grief"</span>
+                <span class="diag">Opening on "There was," then mood-noun on mood-noun. Both on your list. Ground it first, let the feeling rise.</span>
+                <span class="fix">"The coast gave her nothing that morning&mdash;no birds, no wind, the water flat as slate&mdash;and it read like grief."</span>
+              </span>
+              <span class="flag">
+                <span class="code k">K</span> <span class="quote">"landscape"</span>
+                <span class="diag">On your banned list since the first session. Name the ground.</span>
+                <span class="fix">"the shingle grey, the water greyer"</span>
+              </span>
+              <span class="flag">
+                <span class="code r">R</span> <span class="quote">"&mdash; the landscape grey, the water greyer &mdash;"</span>
+                <span class="diag">The em-dash aside you ruled a tic. Let the clause carry it.</span>
+              </span>
+            </span>
+
+            <span class="tblock step">
+              <span class="flag-level"><span class="lvl2">LEVEL 2 · REVIEW</span></span>
+              <span class="flag">
+                <span class="code q">Q</span> <span class="quote">47 words in one sentence, against your essay median of 31.</span>
+                <span class="diag">Long is you. This may be long past momentum into sprawl. Your call, not mine.</span>
+              </span>
+            </span>
+
+            <span class="tblock step">
+              <span class="tally"><span class="k">K&times;2</span>&nbsp;&nbsp;<span class="r">R&times;1</span>&nbsp;&nbsp;<span class="q">Q&times;1</span> &nbsp;·&nbsp; 0 unresolved</span>
+              <span class="tline terminal__logged">the audit reads your draft against your profile only. It has no opinion on whether the paragraph is good.</span>
+            </span>
+          </div>
+        </div>
+        </div><!-- /.demo -->
+      </div>
+    </section>
+
+    <section class="vsection vsection--warm" id="record">
+      <div class="container">
+        <h3 class="reveal">The record</h3>
+        <p class="vsection__lead reveal">Built in the open.</p>
+        <p class="reveal">The method is not a pitch. It is being worked out in public, pass by pass, with its failures left in. The record lives at sageframe.substack.com.</p>
+        <a class="cta-line reveal" href="https://sageframe.substack.com" target="_blank" rel="noopener">Read the record on Substack <span class="arrow">&rarr;</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Constructive Interference&mdash;a practice by the author. Documented at <a href="https://sageframe.substack.com" target="_blank" rel="noopener">sageframe.substack.com</a>.</p>
+      <p><a href="/">&larr; the practice</a></p>
+    </div>
+  </footer>
+</body>
+</html>
