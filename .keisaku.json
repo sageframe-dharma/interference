@@ -1,0 +1,76 @@
+{
+  "keisaku": 1,
+  "works": [
+    {
+      "id": "interference",
+      "name": "Interference",
+      "hero": "Voice and machine, held in phase.",
+      "importance": 9,
+      "featured": true,
+      "group": "constructive-interference",
+      "themes": [
+        "relationship",
+        "knowledge"
+      ],
+      "sort_order_within_group": 10,
+      "tags": [
+        "javascript",
+        "11ty-eleventy"
+      ],
+      "media": [
+        "website"
+      ],
+      "status": "in-development",
+      "repo": "https://github.com/sageframe-dharma/interference.git",
+      "deployment": [
+        {
+          "label": "Informational site",
+          "url": "https://interference.sageframe.net",
+          "role": "communication"
+        }
+      ],
+      "tech_stack": "JavaScript (@11ty/eleventy)",
+      "created": "2026-07-03",
+      "last_updated": "2026-07-03",
+      "conceived": "2026-07-03",
+      "short_description": "The public home of Constructive Interference — the practice and its four instruments for keeping a writer's voice and judgment intact while writing with AI.",
+      "substantive_description": [
+        "Constructive Interference holds that human voice and machine assistance can either cancel or reinforce, depending on whether they are held in phase — the same wave metaphor the body of work draws its name from. The site presents the thesis as both concept and implementation: an interactive explanation of the physics, then four instruments that operationalize the practice. Voice DNA mirrors a writer's voice back from their own text to catch drift; Superposition scaffolds a writing session so the human's judgment shapes every consequential choice; Kiku (聴く, \"listen\") extracts and catalogs language patterns from AI collaborations for study; and Destructive Interference maps eight structural failure classes — the tells that survive the removal of the obvious AI words. Each instrument has a dedicated page with a walkthrough and worked examples. It is the relationship surface of the body of work: the public argument that a writer can collaborate with a machine for months without drifting into its voice.",
+        "A static site built with Eleventy (11ty v3) and Nunjucks templates, with a Canvas-based interactive wave visualization, deployed on Cloudflare Pages. Live at interference.sageframe.net."
+      ],
+      "images": {
+        "gallery": []
+      },
+      "availability": "published",
+      "usage": "others",
+      "_keisaku": {
+        "generated_at": "2026-11-16T10:49:45",
+        "generator_version": "1",
+        "sources": {
+          "description": "metadata/description.md",
+          "manifest": "package.json"
+        },
+        "derived_defaults": {
+          "id": "interference",
+          "name": "interference",
+          "media": [
+            "software"
+          ],
+          "created": "2026-07-03",
+          "tags": [
+            "javascript",
+            "11ty-eleventy"
+          ],
+          "short_description": "The public home of Constructive Interference — the practice and its four instruments for keeping a writer's voice and judgment intact while writing with AI.",
+          "substantive_description": [
+            "Constructive Interference holds that human voice and machine assistance can either cancel or reinforce, depending on whether they are held in phase — the same wave metaphor the body of work draws its name from. The site presents the thesis as both concept and implementation: an interactive explanation of the physics, then four instruments that operationalize the practice. Voice DNA mirrors a writer's voice back from their own text to catch drift; Superposition scaffolds a writing session so the human's judgment shapes every consequential choice; Kiku (聴く, \"listen\") extracts and catalogs language patterns from AI collaborations for study; and Destructive Interference maps eight structural failure classes — the tells that survive the removal of the obvious AI words. Each instrument has a dedicated page with a walkthrough and worked examples. It is the relationship surface of the body of work: the public argument that a writer can collaborate with a machine for months without drifting into its voice.",
+            "A static site built with Eleventy (11ty v3) and Nunjucks templates, with a Canvas-based interactive wave visualization, deployed on Cloudflare Pages. Live at interference.sageframe.net."
+          ]
+        },
+        "contract_issues": [
+          "no-contract-source"
+        ]
+      }
+    }
+  ]
+}
