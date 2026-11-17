@@ -1,5 +1,5 @@
 {
-  "keisaku": 1,
+  "keisaku": 2,
   "works": [
     {
       "id": "interference",
@@ -44,9 +44,10 @@
       "availability": "published",
       "usage": "others",
       "_keisaku": {
-        "generated_at": "2026-11-16T10:49:45",
+        "generated_at": "2026-11-17T15:26:29",
         "generator_version": "1",
         "sources": {
+          "contract": "ho-process/kamae-6-interference-state-memory.md",
           "description": "metadata/description.md",
           "manifest": "package.json"
         },
@@ -56,6 +57,7 @@
           "media": [
             "software"
           ],
+          "status": "shipped",
           "created": "2026-07-03",
           "tags": [
             "javascript",
@@ -67,9 +69,7 @@
             "A static site built with Eleventy (11ty v3) and Nunjucks templates, with a Canvas-based interactive wave visualization, deployed on Cloudflare Pages. Live at interference.sageframe.net."
           ]
         },
-        "contract_issues": [
-          "no-contract-source"
-        ]
+        "contract_issues": []
       }
     }
   ]
