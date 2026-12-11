@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>What should Tuesday look like? · Impedance · Constructive Interference</title>
-  <meta name="description" content="Walk through Impedance with a three-day calendar and a prepared example from a design conversation.">
+  <title>Impedance · Constructive Interference</title>
+  <meta name="description" content="Compare the model’s original wording with its response after applying the Impedance skill in three prepared examples.">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -54,38 +54,104 @@
 
   <main id="walkthrough" class="impedance">
     <div class="container">
-      <p class="hero__eyebrow">Impedance</p>
-      <h1>What should Tuesday look like?</h1>
-      <p class="vsection__lead"><em>A prepared example from a design conversation.</em></p>
+      <h1>Impedance</h1>
+      <p class="impedance__intro">These examples show how an AI agent explains its work. First you’ll see what you asked for and how the agent answered. Then you can see how the agent answers the same request using the Impedance skill.</p>
+      <nav class="impedance__links" aria-label="Walkthrough examples">
+        <a href="#calendar">Calendar search</a>
+        <a href="#saved-command">Saved replies</a>
+        <a href="#command-history">Recording a walk</a>
+      </nav>
 
-      <div class="impedance__demo">
-        <table class="calendar">
-          <caption>You searched your conversations for “garden.”</caption>
-          <thead>
-            <tr><th scope="col">Monday</th><th scope="col">Tuesday</th><th scope="col">Wednesday</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class="calendar__match">“garden”</td>
-              <td id="tuesday"></td>
-              <td></td>
-            </tr>
-          </tbody>
-        </table>
+      <section id="calendar" class="impedance__example" aria-labelledby="calendar-title">
+        <h2 id="calendar-title">What should Tuesday look like?</h2>
+        <p class="vsection__lead"><em>A prepared example from a design conversation.</em></p>
+        <div class="impedance__demo">
+          <div>
+            <h3 class="impedance__label">What you wanted to happen</h3>
+            <p>You wanted to type a word you remembered and see which days you mentioned it in a conversation.</p>
+            <h3 class="impedance__label">What you gave the agent</h3>
+            <p>You asked, “Can you show my search results on a calendar?” You gave the agent an example from your own conversations. On Monday you wrote about your garden. On Tuesday you talked about music. On Wednesday you had no conversations.</p>
+            <table class="calendar">
+              <caption>You searched your conversations for “garden.”</caption>
+              <thead>
+                <tr><th scope="col">Monday</th><th scope="col">Tuesday</th><th scope="col">Wednesday</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="calendar__match">“garden”</td>
+                  <td id="tuesday"></td>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
-        <div class="impedance__conversation">
-          <blockquote>“Term alone, or over overall use?”</blockquote>
-          <button class="demo-btn" id="ask" type="button" aria-controls="decision" hidden>Ask with Impedance</button>
-          <div id="decision">
-            <p id="question" tabindex="-1">“On Tuesday you had a conversation about something else. On Wednesday you had no conversations at all. When you search for ‘garden,’ should those days look the same on the calendar?”</p>
-            <fieldset id="choices" aria-labelledby="question" hidden>
-              <label><input type="radio" name="tuesday" value="blank" checked> Leave both days blank</label>
-              <label><input type="radio" name="tuesday" value="shade"> Shade Tuesday grey</label>
-            </fieldset>
-            <p class="impedance__summary" role="status">Monday has a match. Tuesday and Wednesday are blank.</p>
+          <div class="impedance__conversation">
+            <h3 class="impedance__label">What the agent said</h3>
+            <blockquote>“Term alone, or over overall use?”</blockquote>
+            <button class="demo-btn" id="ask" data-reveal type="button" aria-controls="decision" hidden>Ask with Impedance</button>
+            <div id="decision">
+              <h3 class="impedance__label" tabindex="-1">What the agent says using Impedance</h3>
+              <p id="question">“On Tuesday you had a conversation about something else. On Wednesday you had no conversations at all. When you search for ‘garden,’ should those days look the same on the calendar?”</p>
+              <fieldset id="choices" aria-labelledby="question" hidden>
+                <label><input type="radio" name="tuesday" value="blank" checked> Leave both days blank</label>
+                <label><input type="radio" name="tuesday" value="shade"> Shade Tuesday grey</label>
+              </fieldset>
+              <p class="impedance__summary" role="status">Monday has a match. Tuesday and Wednesday are blank.</p>
+            </div>
           </div>
         </div>
-      </div>
+      </section>
+
+      <section id="saved-command" class="impedance__example" aria-labelledby="command-title">
+        <h2 id="command-title">What happens to the greeting you typed?</h2>
+        <div class="impedance__demo">
+          <div>
+            <h3 class="impedance__label">What you wanted to happen</h3>
+            <p>You wanted people using your messaging app to send a familiar reply without typing it every time.</p>
+            <h3 class="impedance__label">What you gave the agent</h3>
+            <p>You asked, “Can you add a button for saved replies?” You gave it an example. You’ve already typed “Hi, Sam!” when you tap the saved reply “I’m on my way.”</p>
+          </div>
+          <div class="impedance__conversation">
+            <h3 class="impedance__label">What the agent said</h3>
+            <blockquote>“Insert or replace?”</blockquote>
+            <button class="demo-btn" id="ask-command" data-reveal type="button" aria-controls="command-revision" hidden>Ask with Impedance</button>
+            <div id="command-revision">
+              <h3 class="impedance__label" tabindex="-1">What the agent says using Impedance</h3>
+              <p id="command-question">“When you tap ‘I’m on my way,’ should the app add it after ‘Hi, Sam!’ or erase the greeting and leave only the saved reply?”</p>
+              <fieldset id="command-choices" aria-labelledby="command-question" hidden>
+                <label><input type="radio" id="insert-command" name="command-placement" value="insert" checked> Keep my greeting</label>
+                <label><input type="radio" id="replace-command" name="command-placement" value="replace"> Replace my greeting</label>
+              </fieldset>
+              <figure class="impedance__fixture">
+                <figcaption>Your message would read</figcaption>
+                <p><output id="command-result" for="insert-command replace-command">Hi, Sam! I’m on my way.</output></p>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="command-history" class="impedance__example" aria-labelledby="history-title">
+        <h2 id="history-title">How do I record my first walk?</h2>
+        <div class="impedance__demo">
+          <div>
+            <h3 class="impedance__label">What you wanted to happen</h3>
+            <p>You wanted someone using your walking app for the first time to get home and see how far they walked.</p>
+            <h3 class="impedance__label">What you gave the agent</h3>
+            <p>You asked, “Can you write the instructions for someone’s first walk?” You showed the agent how the app works. The <strong>Start walk</strong> button starts recording the distance. The <strong>Finish</strong> button saves the walk under <strong>My walks</strong>.</p>
+          </div>
+          <div class="impedance__conversation">
+            <h3 class="impedance__label">What the agent said</h3>
+            <blockquote>“Open My walks to see how far you walked.”</blockquote>
+            <button class="demo-btn" id="ask-history" data-reveal type="button" aria-controls="history-revision" hidden>Show the instructions with Impedance</button>
+            <div id="history-revision">
+              <h3 class="impedance__label" tabindex="-1">What the agent says using Impedance</h3>
+              <p>“Before you set off, tap <strong>Start walk</strong>. When you get home, tap <strong>Finish</strong>. Then open <strong>My walks</strong> to see how far you walked.”</p>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
   </main>
 
