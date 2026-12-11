@@ -191,13 +191,14 @@ nav.primary a:hover, nav.primary a[aria-current="page"] { color: var(--color-ink
 }
 .sheet-backdrop.visible { display: block; opacity: 1; }
 .bottom-sheet {
+  visibility: hidden;
   position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-sheet);
   background: var(--color-ground); border-top: 2px solid var(--color-accent);
   border-radius: 12px 12px 0 0; padding: 1.25rem 1.75rem 2.25rem;
   transform: translateY(100%); transition: transform 0.3s var(--ease-out);
   box-shadow: 0 -4px 24px rgba(26,26,26,0.14);
 }
-.bottom-sheet.open { transform: translateY(0); }
+.bottom-sheet.open { visibility: visible; transform: translateY(0); }
 .sheet-handle { width: 36px; height: 4px; background: var(--color-rule); border-radius: 2px; margin: 0 auto 1.25rem; }
 .bottom-sheet nav { display: flex; flex-direction: column; }
 .bottom-sheet nav a {
@@ -351,6 +352,7 @@ a.instrument-featured:hover .instrument-featured__cta .arrow { transform: transl
   padding: 0.2rem 0.55rem; white-space: nowrap;
 }
 .status.is-live { color: var(--color-accent); border-color: var(--color-accent); }
+.status.is-design { color: var(--color-ink-light); text-transform: none; }
 
 /* The three context instruments — not links, honest hierarchy */
 .instrument-list { margin-top: 1.25rem; }
@@ -537,6 +539,61 @@ figure.claim {
 figure.claim figcaption { margin-top: 1.25rem; font-family: var(--font-mono); font-size: 0.7rem; color: var(--color-ink-muted); }
 @media (max-width: 520px) { .claim__gloss > div { grid-template-columns: 1fr; gap: 0.1rem; } }
 
+/* ----------------------- IMPEDANCE CALENDAR ------------------------------ */
+.impedance { padding: clamp(2rem, 6vw, 5rem) 0; }
+.impedance .vsection__lead { margin: 0.75rem 0 0; }
+.impedance__demo {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+  align-items: start;
+  gap: clamp(1.25rem, 4vw, 3rem);
+  margin-top: clamp(1.5rem, 4vw, 3rem);
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--color-rule);
+}
+.calendar { width: 100%; table-layout: fixed; border-collapse: collapse; }
+.calendar caption { margin-bottom: 0.85rem; text-align: left; font-weight: 500; }
+.calendar th, .calendar td { border: 1px solid var(--color-rule); text-align: center; }
+.calendar th {
+  padding: 0.45rem 0;
+  font: 500 0.78rem var(--font-mono);
+  background: var(--color-ground-warm);
+}
+.calendar td {
+  height: 5rem;
+  padding: 0.35rem;
+  font-size: 0.92rem;
+  line-height: 1.3;
+  background: var(--color-white);
+}
+.calendar .calendar__match {
+  background: var(--color-dark-bg);
+  color: var(--color-white);
+  font-family: var(--font-mono);
+}
+.calendar .calendar__activity { background: #dadada; }
+.impedance__conversation blockquote {
+  margin-bottom: 0.9rem;
+  padding-left: 0.85rem;
+  border-left: 2px solid var(--color-accent);
+  font: italic 1.35rem/1.35 var(--font-display);
+}
+.impedance__conversation .demo-btn { min-height: 2.75rem; color: var(--color-ink); }
+.impedance__conversation .demo-btn:hover { background: var(--color-ground-warm); }
+.impedance__conversation fieldset { border: 0; margin: 1rem 0 0.6rem; }
+.impedance__conversation label {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 2.75rem;
+  cursor: pointer;
+}
+.impedance__conversation input { accent-color: var(--color-ink); }
+.impedance__summary { font-size: 0.88rem; }
+@media (max-width: 720px) {
+  .impedance__demo { grid-template-columns: 1fr; }
+}
+
 /* ----------------------- THE EIGHT CLASSES ------------------------------- */
 .classes {
   list-style: none; margin: 1.75rem 0 0; padding: 0; max-width: none;
@@ -572,9 +629,11 @@ footer a { color: var(--color-accent); }
 footer a:hover { color: var(--color-ink); }
 
 /* ------------------------------ RESPONSIVE ------------------------------- */
-@media (max-width: 720px) {
+@media (max-width: 850px) {
   nav.primary { display: none; }
   .nav-toggle { display: block; }
+}
+@media (max-width: 720px) {
   .instrument-featured__head { flex-direction: row; }
 }
 

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What should Tuesday look like? · Impedance · Constructive Interference</title>
+  <meta name="description" content="Walk through Impedance with a three-day calendar and a prepared example from a design conversation.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="/js/impedance.js" defer></script>
+  <script src="/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#walkthrough">Skip to the walkthrough</a>
+
+  <header>
+    <div class="container">
+      <a class="wordmark" href="/">
+        <svg class="mark" viewBox="0 0 40 24" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round">
+          <path d="M2 12 Q9 4 16 12 T30 12" stroke="#c45a2d" stroke-opacity="0.75"/>
+          <path d="M2 12 Q9 20 16 12 T30 12" stroke="#3a7ca5" stroke-opacity="0.75"/>
+          <path d="M2 12 Q10 12 18 12 T38 12" stroke="#1a1a1a"/>
+        </svg>
+        Constructive Interference
+      </a>
+      <nav class="primary">
+        <a href="/voice-dna/">voice dna</a>
+        <a href="/destructive-interference/">destructive interference</a>
+        <a href="/kiku/">kiku</a>
+        <a href="/superposition/">superposition</a>
+        <a href="/impedance/" aria-current="page">impedance</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="bottomSheet">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="sheet-backdrop" id="sheetBackdrop"></div>
+  <div class="bottom-sheet" id="bottomSheet">
+    <div class="sheet-handle"></div>
+    <nav>
+      <a href="/voice-dna/">voice dna</a>
+      <a href="/destructive-interference/">destructive interference</a>
+      <a href="/kiku/">kiku</a>
+      <a href="/superposition/">superposition</a>
+      <a href="/impedance/" aria-current="page">impedance</a>
+    </nav>
+  </div>
+
+  <main id="walkthrough" class="impedance">
+    <div class="container">
+      <p class="hero__eyebrow">Impedance</p>
+      <h1>What should Tuesday look like?</h1>
+      <p class="vsection__lead"><em>A prepared example from a design conversation.</em></p>
+
+      <div class="impedance__demo">
+        <table class="calendar">
+          <caption>You searched your conversations for “garden.”</caption>
+          <thead>
+            <tr><th scope="col">Monday</th><th scope="col">Tuesday</th><th scope="col">Wednesday</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="calendar__match">“garden”</td>
+              <td id="tuesday"></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="impedance__conversation">
+          <blockquote>“Term alone, or over overall use?”</blockquote>
+          <button class="demo-btn" id="ask" type="button" aria-controls="decision" hidden>Ask with Impedance</button>
+          <div id="decision">
+            <p id="question" tabindex="-1">“On Tuesday you had a conversation about something else. On Wednesday you had no conversations at all. When you search for ‘garden,’ should those days look the same on the calendar?”</p>
+            <fieldset id="choices" aria-labelledby="question" hidden>
+              <label><input type="radio" name="tuesday" value="blank" checked> Leave both days blank</label>
+              <label><input type="radio" name="tuesday" value="shade"> Shade Tuesday grey</label>
+            </fieldset>
+            <p class="impedance__summary" role="status">Monday has a match. Tuesday and Wednesday are blank.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Constructive Interference&mdash;a practice by the author. Documented at <a href="https://sageframe.substack.com" target="_blank" rel="noopener">sageframe.substack.com</a>.</p>
+      <p><a href="/">&larr; the practice</a></p>
+    </div>
+  </footer>
+</body>
+</html>
